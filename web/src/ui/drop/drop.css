@@ -1,0 +1,11 @@
+.drop { position: fixed; inset: 0; z-index: 60; display: grid; padding: 18px; pointer-events: none;
+  background: rgba(255, 255, 255, .55); backdrop-filter: blur(10px);
+  opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+.drop.on { opacity: 1; visibility: visible; }
+.drop-frame { display: grid; place-content: center; justify-items: center; gap: 12px; padding: 24px; text-align: center;
+  border: 2px dashed var(--ice-3); border-radius: 28px; background: rgba(221, 239, 255, .6);
+  scale: .98; transition: scale .5s var(--spring); }
+.drop.on .drop-frame { scale: 1; }
+.drop .face { width: 64px; height: 64px; margin-bottom: 6px; }
+.drop-title { margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.1; letter-spacing: -.04em; text-wrap: balance; }
+.drop .mono { margin: 0; }

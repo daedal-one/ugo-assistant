@@ -1,0 +1,7 @@
+{
+  "model": "omnivoice",
+  "denoise": "off",
+  "profile": "ugo",
+  "speed": 0.9,
+  "pitch": 0.0
+}

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+web/node_modules/
+web/dist/
+web/public/vad/
+.ugo/
+.prepared/
+*.log
+.DS_Store
+web/public/pdfjs/
+
+# Mac app build output (UGO.app, UGO-macos.tar.gz, install.sh)
+packaging/macos/build/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
