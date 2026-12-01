@@ -1,5 +1,5 @@
 [project]
-name = "ugo-teacher"
+name = "ugo-assistant"
 version = "0.1.0"
 description = "Il tuo Codex, a voce, con uno schermo che mostra quello di cui parla."
 requires-python = ">=3.12,<3.13"

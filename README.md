@@ -65,8 +65,8 @@ Node ≥ 22.12, [pnpm](https://pnpm.io). LibreOffice (`soffice` on your `PATH`) 
 for showing Office documents.
 
 ```sh
-git clone https://github.com/daedal-one/ugo-teacher.git
-cd ugo-teacher
+git clone https://github.com/daedal-one/ugo-assistant.git
+cd ugo-assistant
 make install   # Python and web dependencies, models, voice profiles
 make run       # http://127.0.0.1:8792
 ```

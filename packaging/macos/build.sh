@@ -15,7 +15,7 @@ BUILD=$(date +%Y%m%d%H%M)
 COMMIT=$(git -C "$ROOT" rev-parse --short HEAD)
 # What ships: everything else in the repository (notes, agent files, tests) stays out.
 SHIPPED=(ugo scripts voices avatars policy web pyproject.toml uv.lock README.md)
-RELEASE_URL="https://github.com/daedal-one/ugo-teacher/releases/download/v$VERSION/UGO-macos.tar.gz"
+RELEASE_URL="https://github.com/daedal-one/ugo-assistant/releases/download/v$VERSION/UGO-macos.tar.gz"
 UV_VERSION=0.9.28
 UV_SHA256=12163fe09eb292d3ad1ea0f132a84485c902e2ff360d57562bf676e6615fcba0
 

@@ -1917,7 +1917,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ugo-teacher"
+name = "ugo-assistant"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
