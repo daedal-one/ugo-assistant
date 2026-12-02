@@ -1,7 +1,7 @@
 {
   "model": "omnivoice",
   "denoise": "off",
-  "profile": "ugo",
-  "speed": 0.9,
+  "profile": "piero-angela-v2",
+  "speed": 1.0,
   "pitch": 0.0
 }

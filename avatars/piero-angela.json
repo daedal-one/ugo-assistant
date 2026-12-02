@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "piero-angela",
+  "name": "Piero Angela",
+  "welcome": ["Ogni volta", "è una grande emozione."],
+  "composer_placeholder": "Oppure scriva a Piero Angela…",
+  "appearance": {"portrait": "piero-angela.png"},
+  "voice": {"model": "omnivoice", "denoise": "off", "profile": "piero-angela-v2", "speed": 1, "pitch": 0},
+  "music": {"asset": "swingle-singers-bach-aria.mp3", "volume": 0.22, "speech_volume": 0.055, "loop": true, "fade_ms": 700}
+}

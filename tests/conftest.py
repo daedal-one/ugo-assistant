@@ -35,6 +35,7 @@ def bundled_voices(tmp_path, monkeypatch, wav):
     shutil.copytree(source, tmp_path / "voices")
     monkeypatch.setattr(voices, "BUNDLED", source)
     monkeypatch.setattr(voices, "ROOT", tmp_path)
+    monkeypatch.setattr(voices, "DEFAULT_PROFILE", "ugo")
     return source
 
 

@@ -1,0 +1,7 @@
+{
+  "model": "omnivoice",
+  "denoise": "off",
+  "profile": "fantozzi-film",
+  "speed": 1.0,
+  "pitch": 0.0
+}

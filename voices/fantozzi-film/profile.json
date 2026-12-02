@@ -1,0 +1,24 @@
+{
+  "model": "k2-fsa/OmniVoice",
+  "source": "Fantozzi e la Corazzata Potëmkin.mp4: 115.28-118.03 s + 769.48-771.30 s, joined with 0.45 s of silence",
+  "title": "Fantozzi (voce del personaggio, dal film)",
+  "segments": [
+    [
+      115.28,
+      118.03
+    ],
+    [
+      769.48,
+      771.3
+    ]
+  ],
+  "ref_text": "Scusi, che danno stasera? Posso dire una parola io?",
+  "language": "it",
+  "method": {
+    "name": "fantozzi-character-voice-from-film",
+    "speaker_labels": "Gemini 4 Neon over the film in 3-minute chunks (fantozzi/narrator/other)",
+    "cutting": "Cri's voice-lab rules (ugo-proxy lora-test select_speaker.py): Parakeet+Whisper words, ECAPA check, cuts in silence",
+    "check": "Gemini 4 Neon listened to every clip; only clean, whole, in-character clips kept",
+    "date": "2026-12-02"
+  }
+}

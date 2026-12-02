@@ -1,0 +1,26 @@
+{
+  "model": "k2-fsa/OmniVoice",
+  "source": "https://youtu.be/lmZRqkdcgHE",
+  "title": "Piero Angela",
+  "segments": [
+    [
+      18.12,
+      32.72
+    ]
+  ],
+  "ref_text": "Effettivamente siamo la prima generazione a poter vedere i pianeti che ruotano insieme a noi intorno al Sole con i loro numerosissimi satelliti, alcuni dei quali molto interessanti.",
+  "language": "it",
+  "source_profile": "piero-angela",
+  "reference_segment": [
+    18.12,
+    32.72
+  ],
+  "comparison_candidate": "B",
+  "recommended_settings": {
+    "model": "omnivoice",
+    "denoise": "off",
+    "profile": "piero-angela-v2",
+    "speed": 1,
+    "pitch": 0
+  }
+}

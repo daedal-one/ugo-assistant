@@ -43,11 +43,14 @@ def download_model():
     )
 
 
+DEFAULT_PROFILE = "fantozzi-omnivoice"
+
+
 class VoiceSettings(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
     model: Literal["qwen-1.7b", "omnivoice"] = "omnivoice"
     denoise: Literal["off", "light", "strong"] = "off"
-    profile: str = "ugo"
+    profile: str = Field(default_factory=lambda: DEFAULT_PROFILE)
     speed: float = Field(default=0.9, ge=0.75, le=1.25)
     pitch: float = Field(default=0, ge=-3, le=3)
     # The model may write sounds like [risata] or [sospiro]; when off, the regia forbids them.

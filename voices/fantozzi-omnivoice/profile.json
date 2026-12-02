@@ -1,0 +1,18 @@
+{
+  "model": "k2-fsa/OmniVoice",
+  "source": "https://youtube.com/shorts/47SmRS1DKXY",
+  "title": "Fantozzi riflessivo",
+  "segments": [
+    [
+      9.6,
+      18.32
+    ]
+  ],
+  "ref_text": "Perché l'italiano, notate bene, non ha il senso dell'umorismo, quindi non accetta volentieri certi discorsi. Li accetta se contrabbandati, se iperbolici.",
+  "language": "it",
+  "source_profile": "fantozzi-riflessivo",
+  "reference_segment": [
+    9.6,
+    18.32
+  ]
+}

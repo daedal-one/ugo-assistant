@@ -1,9 +1,0 @@
-{
-  "version": 1,
-  "id": "ugo",
-  "name": "Ugo",
-  "welcome": ["A disposizione.", "Mi dica pure."],
-  "composer_placeholder": "Oppure scriva a Ugo…",
-  "appearance": {"portrait": "ugo.png"},
-  "voice": {"model": "omnivoice", "denoise": "off", "profile": "ugo", "speed": 0.9, "pitch": 0}
-}

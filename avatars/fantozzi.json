@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "fantozzi",
+  "name": "Ugo · Fantozzi",
+  "welcome": ["A disposizione.", "Mi dica, Dottore."],
+  "composer_placeholder": "Oppure scriva a Ugo…",
+  "appearance": {"portrait": "ugo.png"},
+  "voice": {"model": "omnivoice", "denoise": "off", "profile": "fantozzi-omnivoice", "speed": 1, "pitch": 0}
+}
