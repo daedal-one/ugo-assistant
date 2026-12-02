@@ -108,7 +108,7 @@ your agent works in with `UGO_WORKSPACE=/path/to/project`.
 
 Voice profiles live in [`voices/`](voices/): a short `reference.wav` and its transcript in
 `profile.json`. OmniVoice clones the voice from that reference. To add your own, record
-10–20 seconds of clear speech and follow [`voices/ugo/README.md`](voices/ugo/README.md).
+10–20 seconds of clear speech and follow [`voices/README.md`](voices/README.md).
 Only clone voices you have the right to use.
 
 ## Development
